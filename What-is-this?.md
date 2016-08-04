@@ -11,7 +11,7 @@ The tool can either granulate, resample or both (resampling -> granulation -> ou
 Multiple .wav, .mp3, .aif/aiff files can be opened or drag & dropped into the application. They will be processed one by one and rendered as .wav files. Export folder by default will be the parent folder of opened files, but any folder can be browsed.
 Option to delete original files after processing is also present, deletes right after all processing is done.
 ***
-**Granulate**
+# **Granulate**
 Granulation has 6 settings:
 • Varied grain size
 • Varied stretch factor 
