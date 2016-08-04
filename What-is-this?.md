@@ -11,12 +11,12 @@ Option to delete original files after processing is also present, deletes right 
 
 ## **Granulate**
 Granulation has 6 settings:
-* • Varied grain size
-• Varied stretch factor 
-• Voice count
-• Amplitude envelope 
-• Length of new files 
-• Number of new files
+* Varied grain size
+* Varied stretch factor 
+* Voice count
+* Amplitude envelope 
+* Length of new files 
+* Number of new files
 
 **Varied grain size**
 Grain size is in milliseconds. It has 2 range knobs and a middle circular picker.
@@ -42,10 +42,10 @@ By default is 1, meaning 1 file will be generated per each opened file. Up to 10
 ##**Resample**
 
 **Resampling has 5 settings:**
-1• Sampling rate
-2• Interpolation
-3• Bit rate
-4• Append to name • Mono/Stereo
+* Sampling rate
+* Interpolation
+* Bit rate
+* Append to name • Mono/Stereo
 
 **Sampling rate**
 Wide range of sampling rates available, as low as 11,025Hz and as high as 192,00Hz. See here for more information on sampling rates.
