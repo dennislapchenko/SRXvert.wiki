@@ -11,9 +11,9 @@ Option to delete original files after processing is also present, deletes right 
 
 ## **Granulate**
 Granulation has 6 settings:
-• Varied grain size
-• Varied stretch factor 
-• Voice count
+>• Varied grain size
+>• Varied stretch factor 
+>• Voice count
 • Amplitude envelope 
 • Length of new files 
 • Number of new files
