@@ -1,5 +1,7 @@
 A Project that i did for university, first C++ experience, code is in quite bad form but the built application does wonders. Therefore I believe this project should be continued!
 
+***
+
 **MANUAL:**
 Product: multiple file granular re-synthesis and resampling tool ‘SRXvert’.
 Language and frameworks used: C++11, JUCE library & personal JUCE extensions.
@@ -8,7 +10,7 @@ The tool can either granulate, resample or both (resampling -> granulation -> ou
 **General**
 Multiple .wav, .mp3, .aif/aiff files can be opened or drag & dropped into the application. They will be processed one by one and rendered as .wav files. Export folder by default will be the parent folder of opened files, but any folder can be browsed.
 Option to delete original files after processing is also present, deletes right after all processing is done.
-
+***
 **Granulate**
 Granulation has 6 settings:
 • Varied grain size
@@ -38,14 +40,14 @@ Various grain amplitude envelopes are implemented, giving a wide range of result
 How big in milliseconds each rendered file will be
 **Number of new files**
 By default is 1, meaning 1 file will be generated per each opened file. Up to 10 files can be generated per each source file.
- 
+ ***
 **Resample**
 
 **Resampling has 5 settings:**
-• Sampling rate
-• Interpolation
-• Bit rate
-• Append to name • Mono/Stereo
+1• Sampling rate
+2• Interpolation
+3• Bit rate
+4• Append to name • Mono/Stereo
 
 **Sampling rate**
 Wide range of sampling rates available, as low as 11,025Hz and as high as 192,00Hz. See here for more information on sampling rates.
