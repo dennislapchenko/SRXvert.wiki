@@ -11,9 +11,9 @@ Option to delete original files after processing is also present, deletes right 
 
 ## **Granulate**
 Granulation has 6 settings:
->• Varied grain size
->• Varied stretch factor 
->• Voice count
++• Varied grain size
+-• Varied stretch factor 
+*• Voice count
 • Amplitude envelope 
 • Length of new files 
 • Number of new files
@@ -26,7 +26,7 @@ If min/max range knobs are at the same position as middle picker then there will
 Same random range knobs and circular picker with bias setting as with grain size.
 1.0x stretch leaves each grain untouched. 0.5x plays it 2 times the speed, 2.0x plays half the speed, etc. With the current version the stretching algorithm also pitch shifts the grain.
 
-**NOTE:** Random grain and stretch are applied to each grain on every audio channel and with every voice.
+>**NOTE:** Random grain and stretch are applied to each grain on every audio channel and with every voice.
 
 **Voice count**
 Granulation can be monophonic or polyphonic with up to 30 voices.
