@@ -39,7 +39,7 @@ How big in milliseconds each rendered file will be
 **Number of new files**
 By default is 1, meaning 1 file will be generated per each opened file. Up to 10 files can be generated per each source file.
 
-##**Resample**
+## **Resample**
 
 **Resampling has 5 settings:**
 * Sampling rate
